@@ -1,0 +1,3 @@
+supabase database name: creatroverse
+supabase database password: web103prework
+
