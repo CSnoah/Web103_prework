@@ -37,9 +37,8 @@ The following **additional** features are implemented:
 
 Here's a walkthrough of implemented required features:
 
-👉🏿<img src='https://i.imgur.com/XiGE1Km.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
-👉🏿<img src='https://i.imgur.com/crPN6vk.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
-👉🏿<img src='https://i.imgur.com/f4gp8pp.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+
+👉🏿<img src='https://i.imgur.com/zFJBToy.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
 
 <!-- Replace this with whatever GIF tool you used! -->
 GIF created with ...  👉🏿 GIF tool here
