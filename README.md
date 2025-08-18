@@ -5,7 +5,7 @@ Submitted by: **👉🏿 Noah Mckegney**
 About this web app: **👉🏿 This app allows users to share their favorite content creators
                             by posting them on a public board as an individaul card **
 
-Time spent: **👉🏿 50** hours
+Time spent: **👉🏿 18** hours
 
 ## Required Features
 
@@ -36,16 +36,16 @@ The following **additional** features are implemented:
 ## Video Walkthrough
 
 Here's a walkthrough of implemented required features:
+<img src='https://i.imgur.com/l7eG4W6.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
 
+👉🏿 README would not allow me to show a short enouph gif.
 
-👉🏿<img src='https://imgur.com/a/2VQJn1a' title='Video Walkthrough' width='' alt='Video Walkthrough' />
-
-README would not allow me show a short enouph gif link to website walkthrough instead:
-[Longer Gif link](https://imgur.com/XiGE1Km)
+👉🏿Link to website here is a link to walkthrough instead:
+[Video Walkthrough](https://imgur.com/XiGE1Km)
 
 
 <!-- Replace this with whatever GIF tool you used! -->
-GIF created with ...  👉🏿 GIF tool here
+GIF created with ...  👉🏿 ScreenToGif
 <!-- Recommended tools:
 [Kap](https://getkap.co/) for macOS
 [ScreenToGif](https://www.screentogif.com/) for Windows
@@ -54,6 +54,8 @@ GIF created with ...  👉🏿 GIF tool here
 ## Notes
 
 Describe any challenges encountered while building the app or any additional context you'd like to add.
+
+I struggled a bit with understanding how to user pops and url parameters to get my creator id to my creator page.
 
 ## License
 
