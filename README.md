@@ -38,7 +38,11 @@ The following **additional** features are implemented:
 Here's a walkthrough of implemented required features:
 
 
-👉🏿<img src='https://i.imgur.com/zFJBToy.gif' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+👉🏿<img src='hhttps://imgur.com/a/2VQJn1a' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+
+README would not allow me show a short enouph gif link to website walkthrough instead:
+[Longer Gif link](https://imgur.com/XiGE1Km)
+
 
 <!-- Replace this with whatever GIF tool you used! -->
 GIF created with ...  👉🏿 GIF tool here
