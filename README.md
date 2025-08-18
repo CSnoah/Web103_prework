@@ -38,7 +38,7 @@ The following **additional** features are implemented:
 Here's a walkthrough of implemented required features:
 
 
-👉🏿<img src='hhttps://imgur.com/a/2VQJn1a' title='Video Walkthrough' width='' alt='Video Walkthrough' />
+👉🏿<img src='https://imgur.com/a/2VQJn1a' title='Video Walkthrough' width='' alt='Video Walkthrough' />
 
 README would not allow me show a short enouph gif link to website walkthrough instead:
 [Longer Gif link](https://imgur.com/XiGE1Km)
